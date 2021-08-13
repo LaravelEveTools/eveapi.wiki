@@ -1,5 +1,3 @@
-# Authenticated Endpoints
-
 Many Esi endpoints require a user's authentication, and the necessary scopes. It's up to you to ensure the character is registered with the required scopes. 
 
 To use the authenticated endpoints, you will need to store a users refresh tokens. This can be done using the refresh token model
